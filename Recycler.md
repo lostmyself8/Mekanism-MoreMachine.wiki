@@ -1,3 +1,4 @@
+```json
 {
   "type": "mekmm:recycler",
   "input": {
@@ -10,3 +11,4 @@
     "id": "mekmm:scrap"
   }
 }
+```
