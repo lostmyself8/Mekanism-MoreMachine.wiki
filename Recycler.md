@@ -1,4 +1,4 @@
-Single item input:
+#### Single item input:
 
 ```json
 {
@@ -14,7 +14,7 @@ Single item input:
   }
 }
 ```
-Single tag input:
+#### Single tag input:
 ```json
 {
   "type": "mekmm:recycler",
@@ -29,7 +29,7 @@ Single tag input:
   }
 }
 ```
-Multiple item input:
+#### Multiple item input:
 ```json
 {
   "type": "mekmm:recycler",
