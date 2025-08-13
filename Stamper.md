@@ -1,5 +1,7 @@
 **The recipe of this machine involves two inputs, the main input is our raw materials, and the extra input is the input of the mold.**
 
+##Change "main_input" to "input" after 1.0.4 and beyond.
+
 #### Stamper:
 
 ```json
