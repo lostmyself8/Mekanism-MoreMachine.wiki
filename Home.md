@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
     event.custom(
         {
             "type": "mekmm:stamper",
-            "main_input": {
+            "input": {
                 "count": 1,
     		   "tag": "c:ingots/copper"
             },
