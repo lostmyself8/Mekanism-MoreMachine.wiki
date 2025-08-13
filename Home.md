@@ -2,7 +2,7 @@
 
 Here I will tell you the recipe format for these machines.
 
-Since Kubejs and Crt have not yet been adapted, you can only add your own recipes using the most primitive methods ( e.g. kubejs custom ).
+Since KubeJs and Crt have not yet been adapted, you can only add your own recipes using the most primitive methods ( e.g. kubejs custom ).
 
 #### Add recipes using kubejs:
 ```javascript
