@@ -49,3 +49,4 @@ When "per_tick_usage" is false, the machine will only consume chemicals after ex
   "per_tick_usage":true
 }
 ```
+The secondary output after 1.21.1-1.2.1 and 1.20.1-1.1.0 is the probability output, add the key "secondaryChance"
