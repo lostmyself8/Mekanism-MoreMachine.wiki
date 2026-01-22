@@ -25,4 +25,4 @@ ServerEvents.recipes(event => {
     )
 }
 ```
-Of course, some special methods can also be used, which can be referred to (here)https://github.com/lostmyself8/Mekanism-MoreMachine/wiki/Kubejs for details
+Of course, some special methods can also be used, which can be referred to [here](https://github.com/lostmyself8/Mekanism-MoreMachine/wiki/Kubejs) for details
