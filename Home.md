@@ -25,3 +25,4 @@ ServerEvents.recipes(event => {
     )
 }
 ```
+Of course, some special methods can also be used, which can be referred to here for details
