@@ -139,3 +139,23 @@ This is "stamper.json":
   ]
 }
 ```
+
+### And this is example file
+```
+ServerEvents.recipes(event => {
+    //event.recipes.mekmm.lathe(output, input)
+    event.recipes.mekmm.lathe('minecraft:grass_block', 'minecraft:redstone')
+    //event.recipes.mekmm.rolling_mill(output, input)
+    event.recipes.mekmm.rolling_mill('minecraft:grass_block', 'minecraft:redstone')
+    //event.recipes.mekmm.stamper(output, input, mold)
+    event.recipes.mekmm.stamper('minecraft:grass_block', 'minecraft:redstone', 'minecraft:stone')
+    //event.recipes.mekmm.recycler(output, chance, input)
+    event.recipes.mekmm.recycler('minecraft:grass_block', 0.3, 'minecraft:redstone')
+    //event.recipes.mekmm.planting(main_output, secondary_output, secondary_chance, item_input, chemical_input)
+    event.recipes.mekmm.planting('minecraft:redstone', 'minecraft:grass_block', 0.2, 'minecraft:grass_block', '1x mekanism:oxygen', true)
+    //event.recipes.mekmm.planting(secondary_output, secondary_chance, item_input, chemical_input)
+    event.recipes.mekmm.planting('minecraft:redstone', 0.1, 'minecraft:grass_block', '1x mekanism:oxygen', true)
+    //event.recipes.mekmm.planting(main_output, item_input, chemical_input)
+    event.recipes.mekmm.planting('minecraft:redstone', 'minecraft:grass_block', '1x mekanism:oxygen', true)
+})
+```
